@@ -1,0 +1,138 @@
+==================== 2026-12-10T12:09:27.642095Z | 01a25fdb-c329-75f1-ade7-03ccfe7eb746 ====================
+12:09:27.652492 [info ]: Installing dbt project and profile setup
+12:09:27.767012 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+12:09:27.807757 [info ]: Success Project created successfully!
+12:09:27.808425 [info ]: Info Project name: jaffle_shop
+12:09:27.811258 [info ]: Info Project directory: jaffle_shop
+12:09:27.815366 [info ]: Info Setting up your profile...
+12:09:27.826182 [info ]: Info Creating new profile...
+12:13:06.894868 [info ]: Success Profile written to C:\Users\Asus\.dbt\profiles.yml
+12:13:06.897537 [info ]: Validating profile inputs, adapters, and connection
+
+12:13:06.899345 [info ]: dbt 2.0.13
+12:13:06.912285 [info ]: Started loading project
+12:13:06.984553 [info ]: Loading ~/.dbt/profiles.yml
+12:13:07.009732 [info ]: Finished loading project [  0.10s]
+12:13:07.016329 [info ]: Started debugging
+12:13:07.017776 [info ]: Debugging profile: dev
+12:13:07.017970 [info ]: Debugging dbt version: 2.0.13
+12:13:07.018513 [info ]: Debugging platform: windows x86_64 (windows)
+12:13:07.019706 [info ]: Debugging adapter type: snowflake (remote)
+12:13:07.077092 [info ]: Debugging dependencies:
+  git: OK
+12:13:07.084050 [info ]: Debugging connection:
+  "account": "GTPUSHD-PD70396.snowflakecomputing.com",
+  "user": "sbs7357",
+  "database": "LEARNDBT",
+  "warehouse": "COMPUTE_WH",
+  "schema": "test",
+  "role": "ACCOUNTADMIN"
+12:13:07.101753 [debug]: Snowflake driver resolved: snowflake 0.21.0.dev+dbt0.21.21
+12:16:28.933223 [info ]: Debugging connection test: ERROR
+12:16:28.935668 [info ]: Finished debugging [  3m21s]
+12:16:28.944477 [error]: [AuthenticationFailed (dbt1011)]: dbt was unable to connect to the database configured for the `snowflake` adapter.
+The following error was returned:
+
+Post "https://GTPUSHD-PD70396.snowflakecomputing.com.snowflakecomputing.com:443/session/v1/login-request?databaseName=LEARNDBT&requestId=99da8f68-c179-459f-5569-cc3bcde91128&request_guid=3ee65d4f-30e6-4c19-522f-87ea81f7c96a&roleName=ACCOUNTADMIN&schemaName=test&warehouse=COMPUTE_WH": tls: failed to verify certificate: x509: certificate is valid for *.privatelink.snowflakecomputing.com, *.prod3.us-west-2.aws.snowflakecomputing.com, *.prod3.us-west-2.snowflakecomputing.com, *.snowflakecomputing.com, *.us-west-2.aws.privatelink.snowflakecomputing.com, *.us-west-2.aws.snowflakecomputing.com, *.us-west-2.privatelink.snowflakecomputing.com, *.us-west-2.snowflakecomputing.com, privatelink.snowflakecomputing.com, prod3.us-west-2.aws.snowflakecomputing.com, prod3.us-west-2.snowflakecomputing.com, snowflakecomputing.com, us-west-2.aws.privatelink.snowflakecomputing.com, us-west-2.aws.snowflakecomputing.com, us-west-2.privatelink.snowflakecomputing.com, us-west-2.snowflakecomputing.com, not GTPUSHD-PD70396.snowflakecomputing.com.snowflakecomputing.com
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/core/connect-data-platform/connection-profiles
+12:16:28.944942 [info ]: New version available 2.0.18 (run `winget install --id dbtLabs.dbt --exact --version 2.0.18`)
+12:16:29.214941 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error for target 'dev' [7m 2s]
+==================== 2026-12-10T12:19:01.535408Z | 01a25fe4-851d-7af2-8378-3dd85f26fba2 ====================
+12:19:01.535753 [info ]: Installing dbt project and profile setup
+12:19:01.546058 [info ]: Warning Directory 'jaffle_shop' already exists, using 'jaffle_shop_1' instead
+12:19:01.579505 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+12:19:01.595717 [info ]: Success Project created successfully!
+12:19:01.598003 [info ]: Info Project name: jaffle_shop_1
+12:19:01.598453 [info ]: Info Project directory: jaffle_shop_1
+12:19:27.452847 [info ]: Info Setting up your profile...
+12:19:27.453519 [info ]: Loading ~/.dbt/profiles.yml
+12:19:27.461212 [info ]: Info Creating new profile...
+12:20:47.927849 [info ]: Success Profile written to C:\Users\Asus\.dbt\profiles.yml
+12:20:47.928120 [info ]: Validating profile inputs, adapters, and connection
+
+12:20:47.928308 [info ]: dbt 2.0.13
+12:20:47.928911 [info ]: Started loading project
+12:20:47.930713 [info ]: Loading ~/.dbt/profiles.yml
+12:20:47.945070 [info ]: Finished loading project [  0.02s]
+12:20:47.945586 [info ]: Started debugging
+12:20:47.945880 [info ]: Debugging profile: dev
+12:20:47.946262 [info ]: Debugging dbt version: 2.0.13
+12:20:47.946564 [info ]: Debugging platform: windows x86_64 (windows)
+12:20:47.946783 [info ]: Debugging adapter type: snowflake (remote)
+12:20:48.005723 [info ]: Debugging dependencies:
+  git: OK
+12:20:48.006793 [info ]: Debugging connection:
+  "account": "GTPUSHD-PD70396",
+  "user": "sbs7357",
+  "database": "learndbt",
+  "warehouse": "compute_wh",
+  "schema": "test",
+  "role": "accountadmin"
+12:20:48.008282 [debug]: Snowflake driver resolved: snowflake 0.21.0.dev+dbt0.21.21
+12:20:51.147040 [info ]: Debugging connection test: ERROR
+12:20:51.148336 [info ]: Finished debugging [  3.20s]
+12:20:51.148591 [error]: [AuthenticationFailed (dbt1011)]: dbt was unable to connect to the database configured for the `snowflake` adapter.
+The following error was returned:
+
+[Snowflake] 390100 (08004): Incorrect username or password was specified. [d7d5c6e1-ea48-4c88-af59-55920bd763cf]
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/core/connect-data-platform/connection-profiles
+12:20:51.148644 [info ]: New version available 2.0.18 (run `winget install --id dbtLabs.dbt --exact --version 2.0.18`)
+12:20:51.410946 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error for target 'dev' [1m 50s]
+==================== 2026-12-10T12:21:20.143536Z | 01a25fe6-a28d-7191-b4c7-1a8e4bc1dda8 ====================
+12:21:20.143817 [info ]: Installing dbt project and profile setup
+12:21:20.147691 [info ]: Warning Directory 'jaffle_shop' already exists, using 'jaffle_shop_2' instead
+12:21:20.173301 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+12:21:20.182699 [info ]: Success Project created successfully!
+12:21:20.183376 [info ]: Info Project name: jaffle_shop_2
+12:21:20.183606 [info ]: Info Project directory: jaffle_shop_2
+12:21:26.113004 [info ]: Info Setting up your profile...
+12:21:26.113654 [info ]: Loading ~/.dbt/profiles.yml
+12:21:26.114384 [info ]: Info Creating new profile...
+12:22:43.468982 [info ]: Success Profile written to C:\Users\Asus\.dbt\profiles.yml
+12:22:43.469337 [info ]: Validating profile inputs, adapters, and connection
+
+12:22:43.469557 [info ]: dbt 2.0.13
+12:22:43.470024 [info ]: Started loading project
+12:22:43.471679 [info ]: Loading ~/.dbt/profiles.yml
+12:22:43.490220 [info ]: Finished loading project [  0.02s]
+12:22:43.490498 [info ]: Started debugging
+12:22:43.490656 [info ]: Debugging profile: dev
+12:22:43.490976 [info ]: Debugging dbt version: 2.0.13
+12:22:43.491446 [info ]: Debugging platform: windows x86_64 (windows)
+12:22:43.492113 [info ]: Debugging adapter type: snowflake (remote)
+12:22:43.552331 [info ]: Debugging dependencies:
+  git: OK
+12:22:43.552973 [info ]: Debugging connection:
+  "account": "GTPUSHD-PD70396",
+  "user": "sbs7357",
+  "database": "LEARNDBT",
+  "warehouse": "COMPUTE_WH",
+  "schema": "test",
+  "role": "ACCOUNTADMIN"
+12:22:43.554111 [debug]: Snowflake driver resolved: snowflake 0.21.0.dev+dbt0.21.21
+12:22:45.413341 [debug]: borrow_tlocal_connection() took 1.8588758s
+12:22:45.423787 [debug]: create_debug_span(...).entered() took 2.1126ms
+12:22:45.535589 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 110.1642ms
+12:22:45.540482 [debug]: reader.schema() took 4.8133ms
+12:22:45.545202 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 121.3633ms
+12:22:45.546558 [debug]: concat_batches + normalize_result_column_names took 1.2638ms
+12:22:45.547974 [debug]: record_current_span_status_from_attrs took 1.3578ms
+12:22:45.548490 [debug]: Query executed on node unknown:
+select 1 as id
+12:22:45.548591 [debug]: drop(query_span_guard) (span exit/export) took 553µs
+12:22:45.555378 [debug]: adapter.execute() (full call, incl. adbc_execute_with_options) took 141.9637ms
+12:22:45.556305 [info ]: Debugging connection test: OK (2.0s)
+12:22:45.557545 [info ]: Debugged All checks passed!
+12:22:45.558006 [info ]: Finished debugging [  2.07s]
+12:22:45.559977 [info ]: New version available 2.0.18 (run `winget install --id dbtLabs.dbt --exact --version 2.0.18`)
+12:22:45.901456 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' successfully for target 'dev' [1m 26s]

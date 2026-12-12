@@ -1,0 +1,26 @@
+Git Setup:
+1. this will initialize the  git.
+git init
+
+2. configure identiy using below command
+
+git config --global user.name suresh
+git config --global user.email "your-email@gmail.com"
+
+3.now create a repo in GitHub site /
+
+
+4. Copy your repository HTTPS URL and run:
+
+git remote add origin https://github.com/sureshsuthar1251/data-engg.git
+
+
+5. create your first commit:
+git add .
+git commit -m "Initial commit"
+
+
+Step 6: Push to GitHub
+
+git branch -M main
+git push -u origin main
